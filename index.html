@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPro | Profesyonel Fitness Eğitimi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FIT<span>PRO</span></div>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#hizmetler">Hizmetler</a></li>
+            <li><a href="#iletisim" class="btn-outline">Randevu Al</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Sınırlarını <span class="highlight">Zorla.</span></h1>
+            <p>Bilimsel antrenman metodları ve kişiye özel beslenme planıyla hedefine en kısa sürede ulaş.</p>
+            <a href="#iletisim" class="btn-primary">Hemen Başla</a>
+        </div>
+    </header>
+
+    <section id="hizmetler" class="services">
+        <div class="section-title">
+            <h2>Hizmetlerimiz</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-icon">🏋️‍♂️</div>
+                <h3>Birebir PT</h3>
+                <p>Form odaklı, güvenli ve etkili antrenman seansları.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🥩</div>
+                <h3>Diyet Planı</h3>
+                <p>Makro değerlerine uygun, sürdürülebilir beslenme listesi.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h3>Uzaktan Eğitim</h3>
+                <p>Online takip ve haftalık form değerlendirmesi.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="iletisim" class="contact">
+        <div class="section-title">
+            <h2>Ücretsiz Ön Görüşme</h2>
+            <div class="line"></div>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Adın Soyadın" required>
+            <input type="tel" placeholder="Telefonun" required>
+            <select required>
+                <option value="" disabled selected>Hedefini Seç</option>
+                <option value="yag-yakimi">Yağ Yakımı</option>
+                <option value="kas-kutlesi">Kas Kütlesi</option>
+            </select>
+            <textarea rows="4" placeholder="Notların..."></textarea>
+            <button type="submit" class="btn-primary">Başvuruyu Gönder</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FitPro. Tüm hakları saklıdır.</p>
+        <p>Developed by <span class="highlight">FitCoder</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
